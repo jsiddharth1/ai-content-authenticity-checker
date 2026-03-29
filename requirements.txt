@@ -1,0 +1,5 @@
+flask
+streamlit
+requests
+opencv-python
+numpy
